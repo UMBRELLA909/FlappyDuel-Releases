@@ -38,13 +38,11 @@
 
 [Открыть список релизов](https://github.com/UMBRELLA909/FlappyDuel-Releases/releases)
 
-<!--
 <p align="center">
   <a href="https://github.com/UMBRELLA909/FlappyDuel-Releases/releases/latest/download/FlappyDuel.apk">
     <img src="https://img.shields.io/badge/Скачать_для_Android-APK-16883e?style=for-the-badge&logo=android&logoColor=white" alt="Скачать FlappyDuel для Android">
   </a>
 </p>
--->
 
 ## Что дальше
 
