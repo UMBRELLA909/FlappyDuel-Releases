@@ -37,7 +37,7 @@
   <img src="Images/Results.png" width="49%" alt="Результаты двух раундов">
 </p>
 
-## Версии для Androidу и Windows
+## Версии для Android и Windows
 
 [Открыть список релизов](https://github.com/UMBRELLA909/FlappyDuel-Releases/releases)
 
