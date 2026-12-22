@@ -11,15 +11,18 @@
   <img src="https://img.shields.io/badge/2_игрока-1_экран-228be6?style=flat-square" alt="2 игрока на одном экране">
   <img src="https://img.shields.io/badge/Unity-6-222222?style=flat-square&logo=unity" alt="Unity 6">
   <img src="https://img.shields.io/badge/C%23-7446A1?style=flat-square" alt="C#">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
 </p>
 
 ![Птица приближается к просвету между трубами](Images/Gameplay.png)
 
 ## Как выиграть дуэль
 
-Положите телефон горизонтально. Игрок слева управляет птицей и получает очко за каждый пролёт между трубами. Игрок справа двигает обе трубы вверх и вниз, чтобы поймать соперника. Каждые пять очков трубы приближаются быстрее.
+Играйте вдвоём на одном экране смартфона или компьютера.
 
-После столкновения поменяйтесь ролями. У каждого будет одна попытка за птицу. Побеждает тот, кто пролетит больше раз.
+Первый игрок управляет птицей и получает очко за каждый пролёт между трубами. Второй двигает обе трубы вверх и вниз, чтобы поймать соперника. Каждые пять очков трубы приближаются быстрее.
+
+После столкновения поменяйтесь ролями. У каждого будет одна попытка за птицу. Побеждает тот, кто наберёт больше очков.
 
 ## Управление
 
@@ -42,6 +45,14 @@
   <a href="https://github.com/UMBRELLA909/FlappyDuel-Releases/releases/latest/download/FlappyDuel.apk">
     <img src="https://img.shields.io/badge/Скачать_для_Android-APK-16883e?style=for-the-badge&logo=android&logoColor=white" alt="Скачать FlappyDuel для Android">
   </a>
+  &nbsp;
+  <a href="https://github.com/UMBRELLA909/FlappyDuel-Releases/releases/latest/download/FlappyDuel.zip">
+    <img src="https://img.shields.io/badge/Скачать_для_Windows-ZIP-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать FlappyDuel для Windows">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/UMBRELLA909/FlappyDuel-Releases/releases">Все версии и история обновлений</a>
 </p>
 
 ## Что дальше
